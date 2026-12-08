@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prove It 快检"
+  short_description: "在对话里快速核对一条法条、一个案号、一句结论或几处事实数字是否站得住"
+  default_prompt: "使用 $prove-it-quick：核一下【法条／案号／结论】对不对。"
+policy:
+  allow_implicit_invocation: true

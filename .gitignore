@@ -1,0 +1,8 @@
+# 本机构建用的隐私词表（含委托方名称），不上传
+隐私词.txt
+# 本机测试记录
+prove-it-workspace/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
